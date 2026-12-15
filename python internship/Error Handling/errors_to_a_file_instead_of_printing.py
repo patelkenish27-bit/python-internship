@@ -1,0 +1,11 @@
+try:
+    a = int(input("Enter first number: "))
+    b = int(input("Enter second number: "))
+
+    result = a / b
+
+    print("Result:", result)
+
+except Exception:
+    with open("error.txt", "a") as file:
+        file.write("Error: Division by zero is not allowed.\n")

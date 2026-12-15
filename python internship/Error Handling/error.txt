@@ -1,0 +1,3 @@
+division by zero
+division by zero
+Error: Division by zero is not allowed.
